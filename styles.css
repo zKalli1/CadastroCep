@@ -1,0 +1,92 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fundo geral */
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(135deg, #f2f4f8, #e6e9f0);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container do formulário */
+form {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.5s ease;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #2c3e50;
+    font-size: 1.6rem;
+}
+
+/* Labels */
+label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Inputs */
+input {
+    margin-top: 6px;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    background: #fafafa;
+    transition: all 0.2s ease;
+}
+
+/* Foco elegante */
+input:focus {
+    outline: none;
+    border-color: #4f7cff;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(79, 124, 255, 0.15);
+}
+
+/* Inputs preenchidos automaticamente (efeito sutil) */
+input:not(:focus):valid {
+    background: #fdfefe;
+}
+
+/* Animação suave */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+    form {
+        padding: 22px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+    }
+}
